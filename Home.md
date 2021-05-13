@@ -1,1 +1,19 @@
 # Welcome to the ICG2021 Project B Report
+
+## 3D Model
+
+![](https://i.imgur.com/dSh7D84.png)
+
+## Physics Model
+
+![](https://i.imgur.com/SR2Ld7X.png)
+
+## Operation Control
+
+![](https://i.imgur.com/OeGTyFc.png)
+
+![](https://i.imgur.com/HI9x1Tt.png)
+
+## Lifting Task
+
+![](https://i.imgur.com/uInhF3U.png)
